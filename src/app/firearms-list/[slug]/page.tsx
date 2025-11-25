@@ -8,6 +8,7 @@ export default async function FireArmPage(
   const {slug} = await params;
   console.log(searchQueryParams);
   console.log(slug);
+  /*
   const response = await fetch(`http://localhost:3001/pages/search/`, {
       method: "POST",
       body: JSON.stringify({
@@ -41,5 +42,6 @@ export default async function FireArmPage(
         ))}        
       </div>
     );
-  }  
+  }
+  */
 }

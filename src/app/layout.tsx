@@ -2,8 +2,11 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import HeaderComponent from '@/components/header';
-import NavigationComponent from '@/components/navigation';
-import SubscribeComponent from '@/components/subscribe';
+import AboutComponent from '@/app/components/about';
+import DownloadComponent from '@/app/components/download';
+import ProjectsComponent from '@/app/components/projects';
+import ContactComponent from '@/app/components/contact';
+import EmailComponent from '@/app/components/email';
 import FooterComponent from '@/components/footer';
 
 const geistSans = Geist({
@@ -17,11 +20,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Guns | 1911 Pistols, Rifles, Shotguns & Handguns | Rock Island Armory ",
-  description: "With 30 years of bringing innovative firearms to the U.S at great prices, Armscor deliver guns that are affordable and solid as a rock.",
+  title: "Warren Dano | Software Engineer ",
+  description: "With more than 10 years of bringing solutions to different industries, I deliver quality work and possibilities to any problems.",
 };
 
-export default async function RootLayout({
+export default function RootLayout({
   children
 }: Readonly<{
   children: React.ReactNode;
@@ -32,12 +35,14 @@ export default async function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <div className="grid homepage-container">
+        <div className="sm:grid homepage-container">
           <HeaderComponent />
           <div className="body">
-            <NavigationComponent />
-            {children}
-            <SubscribeComponent />
+            <AboutComponent />
+            <DownloadComponent />
+            <ProjectsComponent />
+            <ContactComponent />
+            <EmailComponent />
           </div>          
           <FooterComponent />
         </div>

@@ -1,6 +1,6 @@
 import styles from './styles.module.css'
 
-export default async function SubscribeComponent(
+export default async function ContactComponent(
 ) {
     return (
         <div className="bg-gray-700 font-bold font-sans p-10 w-auto flex">
