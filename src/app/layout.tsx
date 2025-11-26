@@ -37,7 +37,7 @@ export default function RootLayout({
       >
         <div className="sm:grid homepage-container">
           <HeaderComponent />
-          <div className="body">
+          <div className="body pt-[120px] lg:pt-0">
             <AboutComponent />
             <DownloadComponent />
             <ProjectsComponent />
